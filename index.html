@@ -21,42 +21,13 @@
     <br>
     <a href="pbx.html">Powerboxium INFO and DOWNLOADS</a>
     <br>
+    <a href="thepbxparakeet.html">the tuffest parakeet to ever live</a>
+     <br>
+     
 
    </div>
       <script>
-  document.querySelectorAll('.check-link').forEach(link => {
-    link.addEventListener('click', async function (event) {
-
-      event.preventDefault(); 
-      
-      const targetUrl = this.href;
-      const errorDisplay = document.getElementById('error-message');
-      errorDisplay.textContent = '';
-
-      try {
-
-        const response = await fetch(targetUrl);
-
-        if (!response.ok) {
-          throw new Error('File not found');
-        }
-
-
-        const blob = await response.blob();
-        if (blob.size === 0) {
-          throw new Error('File is empty');
-        }
-
-
-        window.location.href = targetUrl;
-
-      } catch (error) {
-
-        errorDisplay.textContent = "Sorry couldnt find that file or page here! or it was empty and or didnt load.";
-
-      }
-    });
-  });
+ console_write("heheheha");
 </script>
   </body>
 </html>
