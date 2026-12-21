@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <title></title>
+    <link rel="stylesheet" href="page.css" />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  </head>
+  <body>
+    <div class="center">
+   <h1>
+    Where do you want to go?
+   </h1>
+   </div>
+   <div class="center">
+    <a href="home.html">This pages home</a>
+    <br>
+    <a href="pbx.html">Powerboxium INFO and DOWNLOADS</a>
+    <br>
+
+   </div>
+      <script>
+  document.querySelectorAll('.check-link').forEach(link => {
+    link.addEventListener('click', async function (event) {
+
+      event.preventDefault(); 
+      
+      const targetUrl = this.href;
+      const errorDisplay = document.getElementById('error-message');
+      errorDisplay.textContent = '';
+
+      try {
+
+        const response = await fetch(targetUrl);
+
+        if (!response.ok) {
+          throw new Error('File not found');
+        }
+
+
+        const blob = await response.blob();
+        if (blob.size === 0) {
+          throw new Error('File is empty');
+        }
+
+
+        window.location.href = targetUrl;
+
+      } catch (error) {
+
+        errorDisplay.textContent = "Sorry couldnt find that file or page here! or it was empty and or didnt load.";
+
+      }
+    });
+  });
+</script>
+  </body>
+</html>
