@@ -1,3 +1,5 @@
+first basic info and stuffs im putting here
+
 BASIC INFO:
 
 made with rust (barely any rust so far but thats far ahead) assembly c++ and hopes and dreams
@@ -27,3 +29,8 @@ Security :
 
 
     and well thats about it
+
+    update: on the good side the kernel has proven multiple times it can catch and handle exceptions (crash) without silently running in an illegal state
+
+
+    ↑↑↑↑↑↑↑↑↑↑12/22/2026 ↑↑↑↑↑↑↑↑↑↑↑
