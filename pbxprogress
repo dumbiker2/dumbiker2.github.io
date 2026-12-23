@@ -1,0 +1,29 @@
+BASIC INFO:
+
+made with rust (barely any rust so far but thats far ahead) assembly c++ and hopes and dreams
+
+arch : 64 bit
+
+currently does : boots, does tests then halts or crashes.
+
+kernel core: ~40%
+   significant portions still need to be added further strengthened repaired tested or implemented.
+
+GUI  ~0%
+   Only basic VGA and SERIAL driver; effectivly no gui other than basic text with no scrolling.
+
+OS usablity :  0.1% no command line nor gui to make changes or do anything with , but boots so thats the 0.1 .
+
+
+Security :
+   Basic panic screen is there and used ; User mode (ring 3) not implemented , nor kernel security (eg protection from other ring 0 drivers programs etc from writing to kernek memory) :
+
+
+
+   reoccuring issues:
+
+    typos in the makefile,
+    Kernel outgrowning the amount of sectors that the bootloader loads (the bootloader loads a fixed amount of sectors like 40 that the kernel easily outgrows (bootloader loads 40  the actual kernel is 50  either hits)
+
+
+    and well thats about it
